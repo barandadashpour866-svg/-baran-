@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کاوشگر منظومه شمسی (baran)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ستاره‌های پس‌زمینه -->
+    <div class="stars"></div>
+
+    <!-- هدر -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span>✦</span> کاوشگر فضا
+        </a>
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#planets">سیاره‌ها</a>
+            <a href="#sun">خورشید و ستاره‌ها</a>
+            <a href="#space-facts">شگفتی‌های فضا</a>
+            <a href="#quiz">آزمون</a>
+        </nav>
+
+        <a href="#planets" class="header-button">شروع کاوش 🚀</a>
+    </header>
+
+    <main>
+
+        <!-- صفحه آغازین -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="hero-label">یک سفر علمی به دنیای فضا</span>
+
+                <h1>
+                    به دنیای شگفت‌انگیز
+                    <span>منظومه شمسی</span>
+                    خوش آمدی!
+                </h1>
+
+                <p>
+                    از خورشید درخشان تا سیاره‌های دوردست،
+                    با هم به کشف رازهای آسمان شب می‌رویم.
+                    آماده‌ای یک کاوشگر فضایی شوی؟
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#planets" class="primary-button">
+                        دیدن سیاره‌ها
+                    </a>
+
+                    <a href="#sun" class="secondary-button">
+                        آشنایی با خورشید
+                    </a>
+                </div>
+
+                <div class="hero-statistics">
+                    <div>
+                        <strong>۸</strong>
+                        <span>سیاره</span>
+                    </div>
+
+                    <div>
+                        <strong>۱</strong>
+                        <span>ستاره مرکزی</span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>شگفتی فضایی</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-sun">☀</div>
+                <div class="hero-planet hero-planet-one"></div>
+                <div class="hero-planet hero-planet-two"></div>
+                <div class="hero-planet hero-planet-three"></div>
+                <div class="hero-small-star">✦</div>
+            </div>
+
+        </section>
+
+
+        <!-- معرفی منظومه شمسی -->
+        <section class="intro-section" id="about">
+
+            <div class="section-title">
+                <span>OUR SOLAR SYSTEM</span>
+                <h2>منظومه شمسی چیست؟</h2>
+                <p>خانواده بزرگ خورشید و اجرام آسمانی</p>
+            </div>
+
+            <div class="intro-box">
+                <div class="intro-icon">🌌</div>
+
+                <div>
+                    <p>
+                        منظومه شمسی مجموعه‌ای از خورشید و همه اجرامی است
+                        که تحت تأثیر نیروی گرانش آن قرار دارند.
+                        هشت سیاره، قمرهای آن‌ها، سیارک‌ها، دنباله‌دارها
+                        و اجرام کوچک‌تر در این خانواده فضایی زندگی می‌کنند.
+                    </p>
+
+                    <p>
+                        خورشید در مرکز منظومه شمسی قرار دارد و سیاره‌ها
+                        در مسیرهایی به نام مدار به دور آن می‌گردند.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- سیاره‌ها -->
+        <section class="planets-section" id="planets">
+
+            <div class="section-title">
+                <span>MEET THE PLANETS</span>
+                <h2>با هشت سیاره آشنا شویم</h2>
+                <p>
+                    سیاره مورد علاقه‌ات را انتخاب کن و اطلاعاتش را بخوان.
+                </p>
+            </div>
+
+            <div class="planet-grid">
+
+                <button class="planet-card" data-planet="mercury">
+                    <div class="planet-view">
+                        <div class="planet mercury">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>عطارد</h3>
+                    <p>نزدیک‌ترین سیاره به خورشید</p>
+                    <span class="planet-number">01</span>
+                </button>
+
+                <button class="planet-card" data-planet="venus">
+                    <div class="planet-view">
+                        <div class="planet venus">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>زهره</h3>
+                    <p>داغ‌ترین سیاره</p>
+                    <span class="planet-number">02</span>
+                </button>
+
+                <button class="planet-card" data-planet="earth">
+                    <div class="planet-view">
+                        <div class="planet earth">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>زمین</h3>
+                    <p>خانه زیبای ما</p>
+                    <span class="planet-number">03</span>
+                </button>
+
+                <button class="planet-card" data-planet="mars">
+                    <div class="planet-view">
+                        <div class="planet mars">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>مریخ</h3>
+                    <p>سیاره سرخ</p>
+                    <span class="planet-number">04</span>
+                </button>
+
+                <button class="planet-card" data-planet="jupiter">
+                    <div class="planet-view">
+                        <div class="planet jupiter">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>مشتری</h3>
+                    <p>بزرگ‌ترین سیاره</p>
+                    <span class="planet-number">05</span>
+                </button>
+
+                <button class="planet-card" data-planet="saturn">
+                    <div class="planet-view">
+                        <div class="planet saturn">
+                            <div class="saturn-ring"></div>
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>زحل</h3>
+                    <p>سیاره حلقه‌های زیبا</p>
+                    <span class="planet-number">06</span>
+                </button>
+
+                <button class="planet-card" data-planet="uranus">
+                    <div class="planet-view">
+                        <div class="planet uranus">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>اورانوس</h3>
+                    <p>غول یخی</p>
+                    <span class="planet-number">07</span>
+                </button>
+
+                <button class="planet-card" data-planet="neptune">
+                    <div class="planet-view">
+                        <div class="planet neptune">
+                            <div class="planet-texture"></div>
+                        </div>
+                    </div>
+                    <h3>نپتون</h3>
+                    <p>دورترین سیاره</p>
+                    <span class="planet-number">08</span>
+                </button>
+
+            </div>
+
+            <p class="drag-hint">
+                🖱️ برای چرخاندن سیاره‌ها، روی آن‌ها بکش!
+            </p>
+
+        </section>
+
+
+        <!-- اطلاعات سیاره انتخاب شده -->
+        <section class="details-section" id="details">
+
+            <div class="section-title">
+                <span>PLANET EXPLORER</span>
+                <h2>ایستگاه کاوش سیاره‌ها</h2>
+                <p>سیاره را انتخاب کن و از نزدیک بررسی‌اش کن.</p>
+            </div>
+
+            <div class="details-card">
+
+                <div class="details-visual">
+                    <div class="detail-orbit"></div>
+
+                    <div class="details-planet" id="details-planet">
+                        <div class="details-texture"></div>
+                    </div>
+
+                    <div class="detail-moon"></div>
+                    <span class="detail-star">✦</span>
+                </div>
+
+                <div class="details-information">
+
+                    <span class="detail-label">PLANET PROFILE</span>
+
+                    <h2 id="planet-name">زمین را انتخاب کن!</h2>
+
+                    <p id="planet-description">
+                        از قسمت سیاره‌ها، یکی را انتخاب کن تا
+                        اطلاعات کامل آن را در این قسمت ببینی.
+                    </p>
+
+                    <div class="fact-grid">
+
+                        <div class="fact-item">
+                            <span>جایگاه از خورشید</span>
+                            <strong id="planet-position">---</strong>
+                        </div>
+
+                        <div class="fact-item">
+                            <span>قمرها</span>
+                            <strong id="planet-moons">---</strong>
+                        </div>
+
+                        <div class="fact-item">
+                            <span>مدت یک سال</span>
+                            <strong id="planet-year">---</strong>
+                        </div>
+
+                        <div class="fact-item">
+                            <span>مدت یک شبانه‌روز</span>
+                            <strong id="planet-day">---</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="detail-extra">
+                        <h3>🔭 بیشتر بدانیم</h3>
+                        <p id="planet-extra">
+                            اطلاعات جالب هر سیاره اینجا نمایش داده می‌شود.
+                        </p>
+                    </div>
+
+                    <p class="rotation-hint">
+                        ↔️ برای چرخاندن سیاره بزرگ، آن را بکش.
+                    </p>
+
+                    <button class="reset-button" id="reset-planet">
+                        بازگشت به حالت اولیه
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- خورشید -->
+        <section class="sun-section" id="sun">
+
+            <div class="section-title">
+                <span>THE SUN AND STARS</span>
+                <h2>خورشید؛ ستاره درخشان ما</h2>
+                <p>منبع نور و گرمای منظومه شمسی</p>
+            </div>
+
+            <div class="sun-content">
+
+                <div class="sun-visual">
+                    <div class="sun-glow"></div>
+                    <div class="sun-ball">☀</div>
+                </div>
+
+                <div class="sun-information">
+                    <h3>خورشید یک ستاره است!</h3>
+
+                    <p>
+                        خورشید یک ستاره بسیار بزرگ و داغ است.
+                        نور و گرمای آن به زمین می‌رسد و برای زندگی
+                        گیاهان، جانوران و انسان‌ها اهمیت زیادی دارد.
+                    </p>
+
+                    <ul>
+                        <li>☀ خورشید در مرکز منظومه شمسی قرار دارد.</li>
+                        <li>🌡️ از گازهای بسیار داغ ساخته شده است.</li>
+                        <li>🌍 زمین به دور خورشید می‌گردد.</li>
+                        <li>✨ خورشید هم مانند ستاره‌های دیگر نور تولید می‌کند.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="star-explanation">
+                <div class="star-icon">⭐</div>
+
+                <div>
+                    <h3>ستاره‌ها چه هستند؟</h3>
+
+                    <p>
+                        ستاره‌ها گوی‌های بسیار بزرگی از گازهای داغ هستند
+                        که از خود نور و گرما تولید می‌کنند.
+                        خورشید هم یک ستاره است؛ اما چون به زمین نزدیک‌تر است،
+                        بزرگ‌تر و روشن‌تر از ستاره‌های دیگر به نظر می‌رسد.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- دیگر اجرام منظومه شمسی -->
+        <section class="space-facts-section" id="space-facts">
+
+            <div class="section-title">
+                <span>SPACE OBJECTS</span>
+                <h2>دیگر شگفتی‌های منظومه شمسی</h2>
+                <p>در فضا فقط سیاره‌ها و خورشید وجود ندارند!</p>
+            </div>
+
+            <div class="space-grid">
+
+                <article class="space-card">
+                    <div class="space-icon">🌙</div>
+                    <h3>قمرها</h3>
+                    <p>
+                        قمرها اجرامی هستند که به دور سیاره‌ها می‌گردند.
+                        ماه، قمر طبیعی زمین است.
+                    </p>
+                </article>
+
+                <article class="space-card">
+                    <div class="space-icon">☄️</div>
+                    <h3>دنباله‌دارها</h3>
+                    <p>
+                        دنباله‌دارها از یخ، غبار و سنگ ساخته شده‌اند.
+                        هنگام نزدیک شدن به خورشید ممکن است دنباله‌ای درخشان پیدا کنند.
+                    </p>
+                </article>
+
+                <article class="space-card">
+                    <div class="space-icon">🪨</div>
+                    <h3>سیارک‌ها</h3>
+                    <p>
+                        سیارک‌ها اجرام سنگی هستند که به دور خورشید می‌گردند.
+                        بسیاری از آن‌ها در کمربند سیارکی میان مریخ و مشتری قرار دارند.
+                    </p>
+                </article>
+
+                <article class="space-card">
+                    <div class="space-icon">💫</div>
+                    <h3>شهاب‌واره‌ها</h3>
+                    <p>
+                        شهاب‌واره‌ها تکه‌های کوچک سنگ یا فلز در فضا هستند.
+                        اگر وارد جو زمین شوند و بدرخشند، شهاب دیده می‌شود.
+                    </p>
+                </article>
+
+                <article class="space-card">
+                    <div class="space-icon">🪐</div>
+                    <h3>سیاره کوتوله</h3>
+                    <p>
+                        پلوتو یک سیاره کوتوله است.
+                        این جرم آسمانی به دور خورشید می‌گردد،
+                        اما جزو هشت سیاره اصلی نیست.
+                    </p>
+                </article>
+
+                <article class="space-card">
+                    <div class="space-icon">🛰️</div>
+                    <h3>ماهواره‌ها</h3>
+                    <p>
+                        ماهواره‌های مصنوعی ساخته دست انسان هستند
+                        و برای ارتباطات، پیش‌بینی هوا و پژوهش‌های علمی استفاده می‌شوند.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- گردش زمین و مدار -->
+        <section class="orbit-section">
+
+            <div class="section-title">
+                <span>ORBIT AND MOTION</span>
+                <h2>زمین چگونه حرکت می‌کند؟</h2>
+                <p>دو حرکت مهم زمین را بشناسیم.</p>
+            </div>
+
+            <div class="motion-grid">
+
+                <div class="motion-card">
+                    <div class="motion-icon">🌍</div>
+                    <h3>حرکت وضعی</h3>
+                    <p>
+                        زمین به دور خودش می‌چرخد.
+                        این حرکت تقریباً ۲۴ ساعت طول می‌کشد
+                        و باعث به وجود آمدن شب و روز می‌شود.
+                    </p>
+                </div>
+
+                <div class="motion-card">
+                    <div class="motion-icon">☀️</div>
+                    <h3>حرکت انتقالی</h3>
+                    <p>
+                        زمین در مداری به دور خورشید می‌گردد.
+                        این گردش تقریباً ۳۶۵ روز و ۶ ساعت طول می‌کشد
+                        و یک سال را تشکیل می‌دهد.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- آزمون -->
+        <section class="quiz-section" id="quiz">
+
+            <div class="section-title">
+                <span>SPACE QUIZ</span>
+                <h2>آزمون کاوشگران فضا</h2>
+                <p>ببین چقدر درباره منظومه شمسی یاد گرفتی!</p>
+            </div>
+
+            <div class="quiz-box">
+
+                <div class="quiz-progress">
+                    <span id="quiz-number">سؤال ۱ از ۵</span>
+                    <span id="quiz-score">امتیاز: ۰</span>
+                </div>
+
+                <h3 id="quiz-question">
+                    بزرگ‌ترین سیاره منظومه شمسی کدام است؟
+                </h3>
+
+                <div class="quiz-answers" id="quiz-answers">
+                    <button class="quiz-answer" data-answer="زمین">زمین</button>
+                    <button class="quiz-answer" data-answer="مشتری">مشتری</button>
+                    <button class="quiz-answer" data-answer="مریخ">مریخ</button>
+                </div>
+
+                <p id="quiz-result"></p>
+
+                <button id="next-question" class="primary-button" disabled>
+                    سؤال بعدی
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- فوتر -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-about">
+                <a href="#home" class="footer-logo">✦ کاوشگر فضا</a>
+
+                <p>
+                    اینجا سفری علمی به منظومه شمسی داریم.
+                    یاد می‌گیریم، کشف می‌کنیم و از شگفتی‌های جهان لذت می‌بریم.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>دسترسی سریع</h3>
+                <a href="#home">صفحه اصلی</a>
+                <a href="#planets">سیاره‌ها</a>
+                <a href="#sun">خورشید و ستاره‌ها</a>
+                <a href="#space-facts">شگفتی‌های فضا</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>یادگیری</h3>
+                <a href="#about">منظومه شمسی</a>
+                <a href="#details">اطلاعات سیاره‌ها</a>
+                <a href="#sun">ستاره‌ها</a>
+                <a href="#quiz">آزمون علمی</a>
+            </div>
+
+            <div class="footer-message">
+                <div class="footer-star">🌟</div>
+                <h3>همیشه کنجکاو بمان!</h3>
+                <p>جهان پر از چیزهایی است که هنوز کشف نکرده‌ایم.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>ساخته‌شده برای دانش‌آموزان کلاس چهارم 🌍</p>
+            <p>© سفر علمی به منظومه شمسی</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
